@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MoodBoard - Your AI-Powered Journal</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>MoodBoard 🧠✨</h1>
+        <p>Write your thoughts below, and let our AI analyze your mood.</p>
+        
+        <div class="input-section">
+            <textarea id="journal-entry" placeholder="Today I feel..."></textarea>
+             <button id="record-btn">Record Voice Note</button>
+            <button id="analyze-btn">Analyze My Mood</button>
+            
+           
+        </div>
+
+        <div id="result-section" class="hidden">
+            <h2>Your Mood Analysis</h2>
+            <div id="mood-display"></div>
+            <p id="analysis-text"></p>
+        </div>
+        
+        
+  <div id="questions-section" class="hidden">
+            <h3>Reflection Questions</h3>
+            <div id="questions-list">
+                </div>
+            <button id="save-answers-btn" class="hidden">Save Answers</button>
+             <button id="view-entries-btn">View My Entries</button>
+        </div>
+    </div>
+
+    
+</div>
+    <script src="script.js"></script>
+</body>
+</html>

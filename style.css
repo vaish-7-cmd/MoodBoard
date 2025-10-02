@@ -1,0 +1,183 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f0f2f5;
+    color: #333;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    margin: 0;
+}
+
+.container {
+    background-color: #fff;
+    padding: 40px;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+    text-align: center;
+    width: 90%;
+    max-width: 600px;
+}
+
+h1 {
+    color: #4a90e2;
+    margin-bottom: 10px;
+}
+
+p {
+    color: #666;
+    margin-bottom: 30px;
+}
+
+.input-section {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+#journal-entry {
+    width: 100%;
+    height: 150px;
+    padding: 15px;
+    border-radius: 8px;
+    border: 1px solid #ddd;
+    font-size: 16px;
+    resize: none;
+    transition: border-color 0.3s;
+}
+
+#journal-entry:focus {
+    outline: none;
+    border-color: #4a90e2;
+}
+
+#record-btn {
+    padding: 12px 20px;
+    background-color: #e74c3c; /* A different color to distinguish */
+    color: #fff;
+    border: none;
+    border-radius: 8px;
+    font-size: 16px;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+#record-btn.recording {
+    background-color: #c0392b;
+}
+
+#analyze-btn {
+    padding: 12px 20px;
+    background-color: #4a90e2;
+    color: #fff;
+    border: none;
+    border-radius: 8px;
+    font-size: 16px;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+#analyze-btn:hover {
+    background-color: #357ab8;
+}
+
+#result-section {
+    margin-top: 30px;
+    padding: 20px;
+    border: 1px solid #e0e0e0;
+    border-radius: 8px;
+}
+
+.hidden {
+    display: none;
+}
+
+#mood-display {
+    font-size: 48px;
+    margin-bottom: 10px;
+}
+
+#analysis-text {
+    font-style: italic;
+    color: #555;
+}
+/* Add this to your style.css file */
+
+/* Styling for the new answer textareas in the questions section */
+#questions-list textarea {
+    width: 100%;
+    min-height: 80px; /* Provides enough room to write */
+    padding: 10px;
+    border: none; /* Remove default border */
+    border-radius: 8px;
+    font-size: 16px;
+    font-family: inherit;
+    color: #444;
+    background-color: #f9f9f9;
+    box-shadow: inset 0 1px 3px rgba(0,0,0,0.1); /* Soft inset shadow */
+    resize: vertical; /* Allow vertical resizing, but not horizontal */
+    margin-bottom: 15px; /* Spacing between textareas */
+    transition: box-shadow 0.3s ease;
+}
+
+#questions-list textarea:focus {
+    outline: none; /* Remove the default focus outline */
+    box-shadow: inset 0 1px 3px rgba(0,0,0,0.2), 0 0 0 2px #d0e0f0; /* Stronger shadow with a soft glow */
+}
+
+/* Make sure the main journal entry textarea has a similar style for consistency */
+#journal-entry {
+    width: 100%;
+    min-height: 200px;
+    padding: 15px;
+    border: none;
+    border-radius: 12px;
+    font-size: 18px;
+    font-family: 'Arial', sans-serif;
+    background-color: #fff;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+    resize: none;
+    transition: box-shadow 0.3s ease;
+}
+/* Add this to your style.css file */
+
+#save-answers-btn {
+    display: inline-block;
+    padding: 12px 25px;
+    font-size: 16px;
+    font-weight: bold;
+    color: #fff;
+    background-color: #28a745; /* A pleasant green color */
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: background-color 0.3s ease, transform 0.1s ease;
+    margin-top: 20px;
+    width: 100%; /* Make it full-width like the other buttons */
+}
+
+#save-answers-btn:hover {
+    background-color: #218838; /* Darker green on hover */
+}
+#view-entries-btn {
+    background-color: #28a745; /* Same background color */
+    color: white;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 16px;
+    transition: background-color 0.3s ease;
+    width: 100%;
+    margin-top: 10px; /* Add margin to separate it from the Save Answers button */
+}
+
+#view-entries-btn:hover {
+    background-color: #218838; /* Same hover color */
+}
+#save-answers-btn:active {
+    transform: translateY(1px); /* A slight press effect when clicked */
+}
+.hidden {
+    display: none;
+}
